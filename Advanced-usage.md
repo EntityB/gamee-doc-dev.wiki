@@ -1,4 +1,4 @@
-Gamee framework also provides other functionalities that might be helpful. Using them is optional. 
+Gamee framework provides also other functionalities that might be helpful. Using them is optional. 
 
 * [gamee.gameInit](#gameegameinit-adv)
 * [gamee.updateScore](#gameeupdatescore-adv)
@@ -27,10 +27,10 @@ gamee.gameInit("OneButton", {}, capabilities, function(error, data) {
     var sound = data.sound;
 
     // based on game capabilities, you will obtain additional data
-    var saveState = data.saveState;  // data is string
-    var replayData = data.replayData; // data is object
+    var saveState = data.saveState;  // contains data you previously saved
+    var replayData = data.replayData;
     var ghostData = data.replayData;
-    var socialData = data.socialData; // data is object
+    var socialData = data.socialData;
 
 ... // your code that should make game ready
 });
@@ -69,13 +69,22 @@ gamee.gameLoadingProgress(50); // Assets are 50% loaded
 **Simplest usage**
 
 ```javascript
-gamee.gameSave(data, opt_share, opt_cb)
+gamee.gameSave("Data you want to save");
 ```
 
 **Complete usage**
 
 ```javascript
-gamee.gameSave(data, opt_share, opt_cb)
+var dataToSave = { 
+    life: 95,
+    score: 150
+};
+
+// Signature data, opt_share (default false), opt_callback
+gamee.gameSave(JSON.stringify(dataToSave), true, function(error) {
+    if(error !== null)
+        throw error;
+});
 ```
 
 ***
