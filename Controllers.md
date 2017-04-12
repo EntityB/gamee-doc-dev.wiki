@@ -12,6 +12,7 @@ Use one of following controllers.
 * [JoystickWithButton](#joystickwithbutton)
 * [TwoArrowsTwoButtons](#twoarrowstwobuttons)
 * [TwoArrowsOneButton](#twoarrowsonebutton)
+* [FullScreen](#fullscreen)
 
 ***
 
@@ -127,4 +128,18 @@ JoystickButtonController is a `JoystickController` with one button.
         joystickmyController.on('keydown', callback)
 
     ... // your code that should make game ready
+    });
+
+***
+
+### FullScreen
+Full screen controller is different from others. It doesn't show any controll elements and game runs in full screen mode instead of 640x640 window. 
+Controller doesn't provide any events. 
+
+    gamee.gameInit("FullScreen", {}, capabilities, function(error, data) {
+        if(error !== null)
+            throw error;
+        
+        console.log(data.controller); // null
+
     });
