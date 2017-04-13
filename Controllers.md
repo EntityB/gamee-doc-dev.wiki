@@ -7,11 +7,11 @@ Use one of following controllers.
 * [FiveButtons](#fivebuttons)
 * [SixButtons](#sixbuttons)
 * [FourArrows](#fourarrows)
-* [Touch](#touch)
 * [Joystick](#joystick)
 * [JoystickWithButton](#joystickwithbutton)
 * [TwoArrowsTwoButtons](#twoarrowstwobuttons)
 * [TwoArrowsOneButton](#twoarrowsonebutton)
+* [Touch](#touch)
 * [FullScreen](#fullscreen)
 
 ***
@@ -66,30 +66,6 @@ Binded to arrows, spacebar and ctrl on web.
 
 ***
 
-### Touch
-This controller has no buttons. Instead it has a touchpad which triggers *touchstart*, *touchend*, *touchmove*, *touchcancel*, *touchend* events (similar to [Touch event types](https://developer.mozilla.org/en-US/docs/Web/API/TouchEvent#Touch_event_types))
-
-The position of the touch is in the `data.position` argument as a *x* and *y* with the values between [0, 0] for the left top corner and [1, 1] for the bottom right corner ([0.5, 0.5] is the center).
-
-```javascript
-gamee.gameInit("Touch", {}, capabilities, function(error, data) {
-    if(error !== null)
-        throw error;
-
-    var myController = data.controller;
-
-    myController.on('touchstart', function(data) {
-        if (data.position.x < 0.5 && data.position.y < 0.5) {
-            console.log('touch in the top left quadrant');
-        }
-    });
-
-... // your code that should make game ready
-});
-```
-
-***
-
 ### Joystick
 JoystickController emits `change` event, after the position of the joystick is changed. 
 
@@ -131,6 +107,45 @@ gamee.gameInit("JoystickWithButton", {}, capabilities, function(error, data) {
     });
 
     joystickmyController.on('keydown', callback)
+
+... // your code that should make game ready
+});
+```
+
+***
+
+### Slider
+
+```javascript
+gamee.gameInit("Slider", {}, capabilities, function(error, data) {
+    if(error !== null)
+        throw error;
+
+    var myController = data.controller;
+
+... // your code that should make game ready
+});
+```
+
+***
+
+### Touch
+This controller has no buttons. Instead it has a touchpad which triggers *touchstart*, *touchend*, *touchmove*, *touchcancel*, *touchend* events (similar to [Touch event types](https://developer.mozilla.org/en-US/docs/Web/API/TouchEvent#Touch_event_types))
+
+The position of the touch is in the `data.position` argument as a *x* and *y* with the values between [0, 0] for the left top corner and [1, 1] for the bottom right corner ([0.5, 0.5] is the center).
+
+```javascript
+gamee.gameInit("Touch", {}, capabilities, function(error, data) {
+    if(error !== null)
+        throw error;
+
+    var myController = data.controller;
+
+    myController.on('touchstart', function(data) {
+        if (data.position.x < 0.5 && data.position.y < 0.5) {
+            console.log('touch in the top left quadrant');
+        }
+    });
 
 ... // your code that should make game ready
 });
