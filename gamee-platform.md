@@ -15,7 +15,7 @@
 
 Game are listed in the feed and we want users able to play with just two clicks. 
 
-![](https://raw.githubusercontent.com/EntityB/gamee-doc-dev/master/assets/IMG_06%$.PNG)
+![](https://raw.githubusercontent.com/EntityB/gamee-doc-dev/master/assets/IMG_0654.PNG)
 
 When a player selects a game in the feed it shows the player this screen (via picture), and after tapping a button the game starts.
 
