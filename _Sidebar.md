@@ -1,5 +1,5 @@
 1. [Understanding the platform](understanding-the-platform)
-2. [Game in five steps](game-in-five-steps)
+2. [Connect game in five steps](connect-game-in-five-steps)
 3. [All features](all-features)
 3. [Testing games & samples](testing-games-&-samples)
 5. [API](basic-usage)
