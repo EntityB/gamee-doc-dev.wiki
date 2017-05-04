@@ -15,5 +15,26 @@
 
 Game are listed in the feed and we want users able to play with just two clicks. 
 
+![](https://raw.githubusercontent.com/EntityB/gamee-doc-dev/master/assets/IMG_06%$.PNG)
 
 When a player selects a game in the feed it shows the player this screen (via picture), and after tapping a button the game starts.
+
+![](https://raw.githubusercontent.com/EntityB/gamee-doc-dev/master/assets/IMG_0649.PNG)
+
+### Tutorial
+
+There can be a tutorial showing player how to control the game.
+
+![](https://raw.githubusercontent.com/EntityB/gamee-doc-dev/master/assets/IMG_0650.PNG)
+
+### Score
+
+It's displayed with our UI on top of the screen. So there is no need to show score to a player in any other way.
+
+![](https://raw.githubusercontent.com/EntityB/gamee-doc-dev/master/assets/IMG_0651.PNG)
+
+### Pause
+
+If you hit the pause button, the game stops. You can then go to the settings (three dots) and do some other actions there.
+
+![](https://raw.githubusercontent.com/EntityB/gamee-doc-dev/master/assets/IMG_0652.PNG)
