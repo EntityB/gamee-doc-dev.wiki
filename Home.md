@@ -25,10 +25,10 @@ When a player selects a game in the feed it shows the player this screen (via pi
 
 This is where all games are stored chronologically and by category (Arcade, Jump & Run, Puzzle, Abstract, Sports & Racing).
 
-**Featuring** - If we think your game deserves more attention we will display it as featured to boost its presence.
+**Featured** - If we think your game deserves more attention we will display it as featured to boost its presence.
 
 **Latest** - Games published in chronological order to give everyone place to shine.
-Players can also search for games by category or developer.
+Players can also search for games by category or developer. 
 
 
 ## Bonus Features
