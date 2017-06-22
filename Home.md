@@ -12,8 +12,7 @@ While players are not active, Gamee Platform notifies them with their friend’s
 
 ![](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/Notifications%20and%20Vs%20Score.png?raw=true)
 
-## Games monetization
 
-Join Gamee with your own game!
+## Join Gamee with your own game!
 
-Find out how easy it is to publish games with us! You may try to connect an already existing game or an entirely new one. Connecting itcan be done without any registration or assistance. But to publish the game you must ask for access to our internal administration. This wiki explains step by step how to make an HTML5 game compatible with our platform.
+Find out how easy it is to publish games with us! You may try to connect an already existing game or an entirely new one. Connecting it can be done without any registration or assistance. But to publish the game you must ask for access to our internal administration. This wiki explains step by step how to make an HTML5 game compatible with our platform.
