@@ -1,54 +1,19 @@
-## Basic Game Principles & Conditions
+## Overview
 
-* No intro ingame menu. Players go directly to the game and our native UI guides them through the whole process.
-* We prefer games that are language independent. Try not to use any text if possible.
-* No adult content. Games have no age minimum so the content must be appropriate for all ages.
-* Playable on iOS, Android and web. Since the games are coded in HTML5 and Javascript it has to work on every mentioned platform.
-* Our default control system is portrait fullscreen. It's also possible to use some of our predefined controllers (link to the controllers section).
-* Games can't have any in app purchases.
-* 5 MB maximum size. We want games to load quickly, even on slow connections. So please make your games as small as you can.
+Gamee is the HTML5 based platform that offers immediate game experience. Players can access many games not just from the Gamee application, but also directly from Telegram, Kik, Facebook messenger or via web. And all that with almost zero load!
 
+## Gameplay experience
 
-## Feed
+In most cases, each game is a short lobby where the player gets score points for correct progress. Upon finishing a lobby, the score is compared to his highscore and to those of friends and other players. Gamee platform notifies the player how well he did in the game, and in case of beating his own highscore it allows him to share it with others.
 
-Your games will be shown in feed in several sections:
+![](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/Gameplay%20and%20Success.png?raw=true)
 
-**Trending** - If your game is popular, getting lot's of gameplays and/or players spend big amount of time, it will be placed in the trending category which snowballs it's success.
+While players are not active, Gamee Platform notifies them with their friend’s progress and with the important games updates. Players are being compared not just on a one game basis, but across all games in the platform. This brings the competition to the new level.
 
+![](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/Notifications%20and%20Vs%20Score.png?raw=true)
 
-When a player selects a game in the feed it shows the player this screen (via picture), and after tapping a button the game starts.
+## Games monetization
 
-**New Games** - We want for every game to have a chance to get some attention from new players. When your game is published, it's placed in new games category for everyone to see.
+Join Gamee with your own game!
 
-
-## Games Section
-
-This is where all games are stored chronologically and by category (Arcade, Jump & Run, Puzzle, Abstract, Sports & Racing).
-
-**Featured** - If we think your game deserves more attention we will display it as featured to boost its presence.
-
-**Latest** - Games published in chronological order to give everyone place to shine.
-Players can also search for games by category or developer. 
-
-
-## Bonus Features
- 
-These features are optional but will make your game more engaging.
- 
-### Save State
- 
-Enables you to save progress of the game even after player leaves the game. This gives you possibility to make your game level based. You can also work with unlocking achievements, skins and other collectibles in the game that makes players experience deeper and richer.
-
-### Replay
- 
-If game supports replays, players can watch how others performed and comment on it.
-Player shares it with a high score. After that, it's visible in the feed. Other players can access replay in feed and watch a game play of their friends. Then they can comment on it in real time chat.
- 
-This feature supports youtubers and other influencers and gives them opportunity to create more interesting content.
-
-
-### Ghost Mode
- 
-Beside watching a game play, players can try to beat high score of others in ghost mode in the same conditions while seeing performance of the replay owner in the background.
-
-
+Find out how easy it is to publish games with us! You may try to connect an already existing game or an entirely new one. Connecting itcan be done without any registration or assistance. But to publish the game you must ask for access to our internal administration. This wiki explains step by step how to make an HTML5 game compatible with our platform.
