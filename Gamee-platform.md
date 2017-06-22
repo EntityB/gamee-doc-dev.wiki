@@ -10,17 +10,21 @@
 * Scoring has to be connected to our framework. Otherwise the game wouldn't be visible in our leaderboards.
 
 
+
 ## Assets
 
 ### Gamee App
 
 **Cover** (640x640px)
 Main visual representation of the game. It should include its name and some clue on it's theme.
+
 ![](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/Cover%20Image.png?raw=true)
 
 **Social Picture** (600x315px)
 Is a games preview on social networks and Kik messenger. It has to include play button and Gamee logo.
+
 ![](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/Social%20Share%20Image.png?raw=true)
+
 
 ### Telegram + Kik
 
@@ -28,9 +32,11 @@ If you want your game to appear on Telegram and Kik messengers, you have to incl
 
 **Telegram Cover** (640x360px)
 In-game screen with Gamee logo.
+
 ![](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/motofx-tel.jpg?raw=true)
 
 **Gif** (640x360px)
+
 ![](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/motofx.gif?raw=true)
 
 
@@ -38,11 +44,13 @@ In-game screen with Gamee logo.
  
 These features are optional but will make your game more engaging and attract more players.
  
+
 ### Save State
  
 Enables you to save progress of the game even after player leaves the game. This adds a possibility to make your game level based. You can also work with unlocking achievements, skins and other collectibles in the game that makes players experience deeper and richer. All of this leads to better retention.
 
 // image of save state
+
 
 ### Replay and Ghost Mode
  
@@ -56,6 +64,7 @@ This feature supports youtubers and other influencers and gives them space to cr
 
 **Which games are suitable for replays and ghost mode?**
 With shorter gameplay time and packed with action. That's what makes games interesting to watch in replays. If you want to include ghost mode, there has to be a character or another object controlled by a player. Otherwise there isn't anything to play against.
+
 
 ### Avatars and Scores
  
