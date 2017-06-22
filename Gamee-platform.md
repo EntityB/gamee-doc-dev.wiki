@@ -16,12 +16,14 @@
 ### Gamee App
 
 **Cover** (640x640px)
+
 Main visual representation of the game. It should include its name and some clue on it's theme.
 
 ![](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/Cover%20Image.png?raw=true)
 
 
 **Social Picture** (600x315px)
+
 Is a games preview on social networks and Kik messenger. It has to include play button and Gamee logo.
 
 ![](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/Social%20Share%20Image.png?raw=true)
@@ -33,6 +35,7 @@ Is a games preview on social networks and Kik messenger. It has to include play 
 If you want your game to appear on Telegram and Kik messengers, you have to include following assets.
 
 **Telegram Cover** (640x360px)
+
 In-game screen with Gamee logo.
 
 ![](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/motofx-tel.jpg?raw=true)
@@ -69,6 +72,7 @@ Ghost mode is extra feature that enables your game to save level configuration a
 This feature supports youtubers and other influencers and gives them space to create more interesting content for their followers inside your game.
 
 **Which games are suitable for replays and ghost mode?**
+
 With shorter gameplay time and packed with action. That's what makes games interesting to watch in replays. If you want to include ghost mode, there has to be a character or another object controlled by a player. Otherwise there isn't anything to play against.
 
 
