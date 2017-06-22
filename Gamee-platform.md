@@ -13,6 +13,9 @@
 
 ## Assets
 
+To add your game to Gamee, you need to provide us with a few additional assets. Please follow our guidelines while making them.
+
+
 ### Gamee App
 
 **Cover** (640x640px)
