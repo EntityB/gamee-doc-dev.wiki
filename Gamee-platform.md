@@ -70,5 +70,5 @@ With shorter gameplay time and packed with action. That's what makes games inter
  
 It's possible to display scores with avatars of players friends inside the game. This make your game more entertaining and competitive.
 
-
+![](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/Avatars%20in%20games.png?raw=true)
 
