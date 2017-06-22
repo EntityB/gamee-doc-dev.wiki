@@ -1,12 +1,12 @@
 ## Basic Game Principles & Conditions
 
-* No intro in-game menu. Players go directly to the game and our native UI guides them through the whole process.
-* We prefer games that are language independent. Try not to use any text if possible.
-* No adult content. Games have no age minimum so the content must be appropriate for all ages.
-* Playable on iOS, Android and web. Since the games are coded in HTML5 and Javascript it has to work on every mentioned platform.
-* Our default control system is portrait fullscreen. It's also possible to use some of our predefined controllers (link to the controllers section).
+* **No intro in-game menu**. Players go directly to the game and our native UI guides them through the whole process.
+* We prefer games that are **language independent**. Try not to use any text if possible.
+* **No adult content**. Games have no age minimum so the content must be appropriate for all ages.
+* Playable on iOS, Android and web. Since the games are coded in **HTML5 and Javascript** it has to work on every mentioned platform.
+* Our default control system is **portrait fullscreen**. It's also possible to use some of our predefined controllers (https://github.com/EntityB/gamee-doc-dev/wiki/controllers).
 * Games can't have any in app purchases.
-* 4 MB maximum size. We want games to load quickly, even on slow connections. So please make your games as small as you can.
+* 5 MB maximum size. We want games to load quickly, even on slow connections. So please make your games as small as you can.
 * Scoring has to be connected to our framework. Otherwise the game wouldn't be visible in our leaderboards.
 
 
@@ -20,10 +20,12 @@ Main visual representation of the game. It should include its name and some clue
 
 ![](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/Cover%20Image.png?raw=true)
 
+
 **Social Picture** (600x315px)
 Is a games preview on social networks and Kik messenger. It has to include play button and Gamee logo.
 
 ![](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/Social%20Share%20Image.png?raw=true)
+
 
 
 ### Telegram + Kik
@@ -40,6 +42,7 @@ In-game screen with Gamee logo.
 ![](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/motofx.gif?raw=true)
 
 
+
 ## Bonus Features
  
 These features are optional but will make your game more engaging and attract more players.
@@ -48,6 +51,7 @@ These features are optional but will make your game more engaging and attract mo
 ### Save State
  
 Enables you to save progress of the game even after player leaves the game. This adds a possibility to make your game level based. You can also work with unlocking achievements, skins and other collectibles in the game that makes players experience deeper and richer. All of this leads to better retention.
+
 
 // image of save state
 
@@ -58,12 +62,15 @@ If your game supports replays, players can watch how others played and comment o
 
 Ghost mode is extra feature that enables your game to save level configuration and allow others to enter it while playing versus a "ghost" from the original gameplay. Imagine that your players could play against their favorite youtuber!
 
+
 // image of reaply + ghost mode
+
 
 This feature supports youtubers and other influencers and gives them space to create more interesting content for their followers inside your game.
 
 **Which games are suitable for replays and ghost mode?**
 With shorter gameplay time and packed with action. That's what makes games interesting to watch in replays. If you want to include ghost mode, there has to be a character or another object controlled by a player. Otherwise there isn't anything to play against.
+
 
 
 ### Avatars and Scores
