@@ -58,8 +58,7 @@ These features are optional but will make your game more engaging and attract mo
  
 Enables you to save progress of the game even after player leaves the game. This adds a possibility to make your game level based. You can also work with unlocking achievements, skins and other collectibles in the game that makes players experience deeper and richer. All of this leads to better retention.
 
-
-// image of save state
+![](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/Save%20State.png?raw=true)
 
 
 ### Replay and Ghost Mode
@@ -69,7 +68,7 @@ If your game supports replays, players can watch how others played and comment o
 Ghost mode is extra feature that enables your game to save level configuration and allow others to enter it while playing versus a "ghost" from the original gameplay. Imagine that your players could play against their favorite youtuber!
 
 
-// image of reaply + ghost mode
+![](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/Replays%20and%20Ghost%20mode.png?raw=true)
 
 
 This feature supports youtubers and other influencers and gives them space to create more interesting content for their followers inside your game.
@@ -85,4 +84,3 @@ With shorter gameplay time and packed with action. That's what makes games inter
 It's possible to display scores with avatars of players friends inside the game. This make your game more entertaining and competitive.
 
 ![](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/Avatars%20in%20games.png?raw=true)
-
